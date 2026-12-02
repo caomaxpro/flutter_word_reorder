@@ -1,5 +1,7 @@
 # flutter_word_reorder
 
+For a more general wrapping sorter that accepts arbitrary widgets, see [drag_sortable_wrap](https://github.com/caomaxpro/drag_sortable_wrap). Its example app includes a word-sorting demonstration based on this package.
+
 A reusable Flutter widget for dragging words into order, including across wrapped rows. It is based on the word-tile prototype in `mobile_custom_ui` and has no dependency on CaoAlarm.
 
 The original visual tile component is retained in `reference/draggable_word.dart.txt` for comparison. The layout and drag algorithm have been reimplemented as a standalone widget.
