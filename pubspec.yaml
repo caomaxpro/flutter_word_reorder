@@ -1,0 +1,14 @@
+name: flutter_word_reorder
+description: A reusable Flutter widget for smoothly reordering words across wrapped rows.
+version: 0.1.0
+repository: https://github.com/caomaxpro/flutter_word_reorder
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.32.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
